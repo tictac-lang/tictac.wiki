@@ -1,1 +1,1 @@
-``TicTac Wiki``
+TicTac Wiki
